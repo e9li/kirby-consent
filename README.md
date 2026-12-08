@@ -1,6 +1,6 @@
 # Kirby Consent
 
-Cookie consent banner for Kirby 5 with **real script gating**, third-party embed
+Cookie consent banner for Kirby 5 and Kirby 6 with **real script gating**, third-party embed
 placeholders and **Google Consent Mode v2** — built on
 [vanilla-cookieconsent](https://github.com/orestbida/cookieconsent) (MIT),
 self-hosted, no subscription, no external CMP service.
@@ -21,7 +21,7 @@ Consent-first defaults:
 
 ## Installation
 
-Requires Kirby 5.2+ and PHP 8.2–8.5.
+Requires Kirby 5.2+ or Kirby 6.0+, and PHP 8.2–8.6.
 
 ```
 composer require e9li/kirby-consent

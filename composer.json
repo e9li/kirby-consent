@@ -3,7 +3,7 @@
     "description": "Cookie consent banner with script gating and Google Consent Mode v2 for Kirby",
     "type": "kirby-plugin",
     "license": "MIT",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "authors": [
         {
             "name": "Rafael Egli",
@@ -34,10 +34,13 @@
         }
     },
     "require": {
-        "php": "~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0",
+        "php": "~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0 || ~8.6.0",
         "getkirby/composer-installer": "^1.2"
     },
     "extra": {
-        "installer-name": "consent"
+        "installer-name": "consent",
+        "kirby": {
+            "compatible": "^5.0 || ^6.0"
+        }
     }
 }
